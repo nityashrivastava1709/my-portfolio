@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nitya Shrivastava · AI/ML Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Cabin+Sketch:wght@700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<style>
+:root{--board:#fbf0e2;--paper:#fffaf2;--lead:#26262b;--muted:#716a60;--tom:#ff5a36;--spring:cubic-bezier(.3,1.5,.5,1);--smooth:cubic-bezier(.2,.8,.2,1);--a:Archivo,"Arial Black",sans-serif;--k:"Cabin Sketch","Comic Sans MS",cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{background:var(--board) linear-gradient(#0000000a 1px,transparent 1px) 0 0/32px 32px;background-image:linear-gradient(#0000000a 1px,transparent 1px),linear-gradient(90deg,#0000000a 1px,transparent 1px);color:var(--lead);font:400 17px/1.55 Satoshi,system-ui,sans-serif;position:relative}
+#grain{position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.28;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2.5px dashed var(--tom);outline-offset:4px}
+nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:14px 4vw;transition:.3s}
+nav.s{background:#fbf0e2cc;backdrop-filter:blur(10px)}
+.logo{font:900 20px/26px var(--a);text-transform:uppercase}@media(max-width:480px){.logo{font-size:15px}}
+.links a,.kick,.foot,#pill,.tag{font-family:var(--a);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.links a{padding:6px 12px}.links a:hover{background:var(--lead);color:var(--board)}
+.btn{display:inline-block;border-radius:99px;padding:12px 24px;font-weight:700;background:var(--lead);color:#fff;border:2px solid var(--lead);transition:.3s var(--spring)}
+.btn:hover{background:var(--tom);border-color:var(--tom);transform:translateY(-2px) rotate(-1.5deg)}
+.ghost{background:none;color:var(--lead)}.ghost:hover{background:var(--lead);border-color:var(--lead)}
+.hero{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1.15fr 1fr;gap:3vw;padding:70px 4vw 0}
+.words{align-self:center;min-width:0;padding-bottom:60px}
+h1{font-size:clamp(54px,min(8.4vw,14svh),150px);margin:8px 0}
+h1,h2,h3{line-height:1.25;font-weight:400}h1 svg,h2 svg,h3 svg{display:block;overflow:visible}
+.head{font-size:clamp(28px,min(3.2vw,5.4svh),46px);line-height:1.25}.head svg{display:block;overflow:visible}
+.short{color:var(--muted);max-width:44ch;margin:14px 0 22px}
+.late{opacity:0;transform:translateY(10px);transition:.6s var(--smooth)}.shown .late{opacity:1;transform:none}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+#rack{align-self:end;display:flex;align-items:flex-end;justify-content:center;gap:10px;border-bottom:3px solid var(--lead);overflow:hidden;padding-top:30px}
+#rack a{width:clamp(56px,min(7.4vw,13svh),112px);animation:pop .9s var(--spring) backwards}
+#rack svg{display:block;width:100%;filter:drop-shadow(7px 4px 6px #0003);transition:.35s var(--spring)}
+#rack a:hover svg,#rack a:focus-visible svg{transform:translateY(-26px) rotate(-1.5deg)}
+@keyframes pop{from{transform:translateY(110%)}}
+section{max-width:1120px;margin:auto;padding:clamp(90px,12vw,170px) 24px 0}
+.kick{font-size:17px;color:var(--muted);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.kick i,.tag{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%)}
+.kick i{width:34px;height:9px;background:linear-gradient(90deg,var(--c) 64%,#e2b98a 64% 86%,#3a3a3d 86%)}
+h2{font-size:clamp(46px,7.2vw,104px);max-width:860px;margin-bottom:64px}
+.wait{opacity:0;transition:opacity .5s var(--smooth)}.wait.on{opacity:1}
+.about{max-width:54ch;color:var(--muted);font-size:clamp(18px,1.8vw,22px)}
+.tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.tag{padding:9px 46px 9px 14px;background:linear-gradient(90deg,var(--c) calc(100% - 30px),#e2b98a 0 calc(100% - 8px),#3a3a3d 0);transition:.3s var(--spring)}
+.tag:hover{transform:translateX(8px) rotate(-2deg)}
+.xp{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.xp figure{background:var(--paper);padding:10px;box-shadow:0 8px 22px #0000001c;transform:rotate(1.2deg)}.xp img{display:block;width:100%}
+@media(max-width:899px){.xp{grid-template-columns:minmax(0,1fr)}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 24px}
+.num{width:74px;height:74px;display:grid;place-items:center;font:700 54px var(--k)}
+h3{font-size:clamp(36px,3.6vw,50px);margin:8px 0}.steps p{font-size:16px;color:var(--muted);max-width:26ch}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+@media(min-width:900px){.work>:nth-child(3n+1):last-child{grid-column:2}}
+.card{display:block;height:100%;background:var(--paper);padding:10px 10px 18px;box-shadow:0 8px 22px #0000001c;transform:rotate(-1.4deg);transition:.35s var(--spring)}
+.work>:nth-child(3n+2) .card{transform:rotate(1deg)}.work>:nth-child(3n) .card{transform:rotate(-.5deg)}
+.work .card:hover{transform:translateY(-8px)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--c);padding:10px 12px;margin:10px -10px 12px;font:900 14px var(--a);text-transform:uppercase}
+.strip i{flex:none;width:40px;height:22px;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 4px,currentColor 4px 5px,transparent 5px 8px)}
+.card p{font-size:15.5px;color:var(--muted);padding:0 4px}
+#contact{text-align:center}#contact .kick{justify-content:center}#contact h2{max-width:980px;margin-inline:auto}
+#reach{display:inline-block;margin:44px auto 24px;max-width:calc(100% - 40px)}#hi{font:700 18px Satoshi,system-ui;cursor:pointer;min-width:290px;max-width:100%}
+.sk{display:flex;flex-wrap:wrap;overflow-wrap:anywhere;gap:12px 28px;justify-content:center;margin-top:16px;font:700 clamp(17px,4.6vw,25px) var(--k);text-decoration:underline}
+.foot{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;color:var(--muted);padding:120px 4vw 80px}
+#layer{position:absolute;top:0;left:0;width:100%;overflow:hidden;pointer-events:none;z-index:20}
+#layer>svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--lead);stroke-width:2.6;stroke-linecap:round;opacity:.82}
+#pen{position:absolute;transform-origin:50% 100%}
+.crumb{position:absolute;width:5px;height:3px;border-radius:2px;background:#f29bb0}
+#pill{position:fixed;left:14px;bottom:14px;z-index:35;background:var(--lead);color:#fff;border-radius:99px;padding:8px 16px;display:flex;gap:8px;align-items:center}
+#pill:before{content:"";width:9px;height:9px;background:var(--tom)}
+#pill.er{background:#c4516f}#pill.er:before{background:#f29bb0}
+@media(max-width:899px){.links{display:none}.hero{grid-template-columns:minmax(0,1fr);padding-top:90px}#rack{margin-top:30px;gap:6px}#rack a{width:clamp(48px,13vw,84px)}.steps,.work{grid-template-columns:1fr 1fr}}
+@media(max-width:559px){.steps,.work{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#pen,#pill{display:none}*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="grain"></div>
+<nav><a class="logo" href="#top">nitya shrivastava</a><div class="links"><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#process">PROCESS</a><a href="#work">WORK</a><a href="#contact">CONTACT</a></div><a class="btn" href="#contact">Let’s talk ↗</a></nav>
+<main id="top">
+<div class="hero"><div class="words">
+<h1>hi, i'm Nitya Shrivastava.</h1>
+<p class="head">I <b>build</b> the brain, the memory and the manners of AI systems.</p>
+<p class="short late">AI engineer who cares more about being right than sounding right.</p>
+<div class="btns late"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#contact">Let’s talk ↗</a></div>
+</div><div id="rack"></div></div>
+<section id="about"><p class="kick" style="--c:#4cae5c">About me · AI/ML Engineer</p>
+<h2 aria-label="Part engineer, part researcher, fully powered by “wait, what if…”">Part engineer, part researcher, fully powered by wait, what if...</h2>
+<div class="wait" id="abt"><p class="about">I’m Nitya, a final-year B.Tech student in Indore who loves building AI that can read, remember and explain itself. I’ve interned at InfoBeans, built a team of agents that helps citizens find government schemes, and I’m researching how evolutionary algorithms can catch market manipulation.</p><div class="tags" id="tags"></div></div></section>
+<section id="experience"><p class="kick" style="--c:#ff5a36">Experience · InfoBeans internship</p>
+<h2>Where theory met real world</h2>
+<div class="wait xp" id="xpw"><div><p class="about">At InfoBeans, I built a Hybrid Graph RAG pipeline that combined vector search with a Neo4j knowledge graph, and automated PII detection and masking using Presidio. Working closely with the team taught me to tackle the duplicate node problem, and deduplicating and normalizing the graph reduced unsupported answers significantly on my golden dataset.</p>
+<div class="tags"><span class="tag" style="--c:#4cae5c">Hybrid Graph RAG</span><span class="tag" style="--c:#5b86c9">Neo4j</span><span class="tag" style="--c:#f0a02c">Presidio</span></div></div>
+<figure><img id="xpimg" alt="Animation: personal details get masked, then duplicate graph nodes merge into one"></figure></div></section>
+<section id="process"><h2>My process</h2><div class="steps" id="steps"></div></section>
+<section id="work"><p class="kick" style="--c:#f0a02c">Selected work</p><h2>Things I've made.</h2><div class="work" id="grid"></div></section>
+<section id="contact"><p class="kick" style="--c:#2b2a28">Contact</p>
+<h2 aria-label="Hiring? Collaborating? Just curious? Start here.">Hiring? Collaborating? Just curious? Start here.</h2>
+<div id="reach"><button class="btn" id="hi" type="button">say hi to Nitya Shrivastava ↗</button><div class="sk"><a id="mail"></a><a href="https://instagram.com/nityashrivastava17" target="_blank" rel="noopener">@nityashrivastava17</a></div></div></section>
+</main>
+<footer class="foot"><span>scroll up to rub it all out ↑</span></footer>
+<div id="layer" aria-hidden="true"><svg id="doodles"></svg><svg id="pen" viewBox="0 0 60 420"></svg></div>
+<div id="pill" aria-hidden="true">scroll to write</div>
+<svg width="0" height="0" style="position:absolute"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feDisplacementMap in="SourceGraphic" scale="1.8"/></filter></svg>
+<script>
+// ===== YOUR CONTENT =====
+const EMAIL='nityashrivastava1709@gmail.com';
+const PHONE='9752517175';
+const WORK=[ // [id, name, link, line, image link or '' for a demo picture]
+['sahayak','SahayakGraph','https://github.com/nityashrivastava1709/Sahayak_Graph','A team of 4 AI agents (profile, discovery, planner, verifier) that matches citizens to the right government schemes out of 3,049, built with LangGraph, Neo4j, ChromaDB and FastAPI.',''],
+['nutrition','Nutrition Label Reader','https://github.com/nityashrivastava1709/nutrition_label_analyser','Reads nutrition labels from photos using OCR (Tesseract and OpenCV) and turns the text into structured data. Improved OCR accuracy from 62% to 73%.',''],
+['summarizer','Text Summarizer','https://github.com/nityashrivastava1709/text-summarizer-transformers','A fine-tuned BART summarizer that scores 0.44 ROUGE-1, 0.19 ROUGE-2 and 0.39 ROUGE-L, built with Hugging Face and PyTorch.',''],
+['tenk','10-K Financial Chatbot','https://github.com/nityashrivastava1709/RAG-PDF-chatbot','Answers questions from dense 10-K filings, grounded in the source text with RAG and LangChain, indexing 10+ financial documents for semantic retrieval.','']];
+const SKILLS=['Python','SQL & data pipelines','RAG: semantic, hybrid, graph','LLMs & evaluations','Multi-agent orchestration','AWS','Power BI','OpenCV / OCR','Machine learning & frameworks'];
+const STEPS=[['Question.','Before writing any code, I ask what’s actually being asked, and what would make the answer wrong.'],['Build.','I wire up the brain, the memory and the manners: retrieval, agents and guardrails that work together.'],['Measure.','I test with recall, precision and golden datasets, because “it sounds right” doesn’t count as evidence.'],['Refine.','I chase down the weird edge case, fix the quiet bug and ship the version I’d trust.']];
+const C=['#4cae5c','#5b86c9','#f0a02c','#2b2a28','#e6dfd0','#ff5a36'];
+const RACK=[ // [label, link, height, colour, light, dark, sharpened, text colour]
+['ABOUT®','#about',500,C[0],'#6cc47a','#388a47',0,'#26262b'],
+['@NITYASHRIVASTAVA17','https://instagram.com/nityashrivastava17',330,C[4],'#f3eee4','#c9c0ad',1,'#26262b'],
+['PROCESS®','#process',410,C[1],'#7aa0da','#43679f',0,'#26262b'],
+['WORK®','#work',560,C[2],'#f7b755','#c97f17',1,'#26262b'],
+['CONTACT®','#contact',450,C[3],'#45443f','#161615',1,'#fbf0e2']];
+
+const BOWL=[[8,-8],[5.5,-10],[2.5,-8.6],[1,-5],[2.6,-1],[5,-.2],[7.4,-2.6],[8,-6]];
+const HUMP=[[2,-6.4],[4.4,-9.4],[6.8,-9.8],[8.2,-7.6],[8.2,0]];
+const BELLY=[[2,-6],[4.5,-9.6],[7.5,-9],[9,-5],[7.5,-1],[4.5,-.1],[2,-2.5]];
+const G={
+a:{w:10.6,s:[BOWL,[[8,-10],[8,-3],[8.7,-.6],[10.3,-.2]]]},
+b:{w:10.4,s:[[[2,-18],[2,0]],BELLY]},
+c:{w:9,s:[[[8,-8],[5.5,-10],[2.6,-8.6],[1,-5],[2.6,-1.2],[5.4,-.1],[8,-2]]]},
+d:{w:10.6,s:[BOWL,[[8,-18],[8,-3],[8.7,-.6],[10.3,-.2]]]},
+e:{w:9.4,s:[[[1.6,-5.2],[5,-5.4],[8,-6.6],[7,-9.4],[4.6,-10],[2.2,-8.4],[1,-5],[2.4,-1.4],[5.2,-.1],[8.2,-2]]]},
+f:{w:7,s:[[[7,-17],[5.2,-18],[3.6,-16.4],[3.2,-12],[3.2,0]],[[.6,-10],[6.4,-10]]]},
+g:{w:10.4,s:[BOWL,[[8,-10],[8,2],[7,5.6],[4.4,6.8],[1.8,5.4]]]},
+h:{w:10.4,s:[[[2,-18],[2,0]],HUMP]},
+i:{w:5,s:[[[2.2,-10],[2.2,-2.5],[3,-.4],[4.6,-.2]],[[2.2,-14.4],[2.4,-13.7]]]},
+j:{w:5.4,s:[[[3,-10],[3,3],[2,6],[0,6.6]],[[3,-14.4],[3.2,-13.7]]]},
+k:{w:9.4,s:[[[2,-18],[2,0]],[[7.6,-10],[2.2,-4.6]],[[4.2,-6.2],[8.4,0]]]},
+l:{w:5,s:[[[2.2,-18],[2.2,-3],[3,-.5],[4.8,-.2]]]},
+m:{w:15,s:[[[2,-10],[2,0]],[[2,-6.4],[4,-9.4],[6.2,-9.6],[7.4,-7.4],[7.4,0]],[[7.4,-6.4],[9.4,-9.4],[11.6,-9.6],[12.8,-7.4],[12.8,0]]]},
+n:{w:10.4,s:[[[2,-10],[2,0]],HUMP]},
+o:{w:10.2,s:[[[5,-10],[2.4,-8.6],[1,-5],[2.4,-1.4],[5,-.1],[7.6,-1.4],[9,-5],[7.6,-8.6],[5,-10],[3.6,-9.5]]]},
+p:{w:10.4,s:[[[2,-10],[2,7]],BELLY]},
+q:{w:10.2,s:[BOWL,[[8,-10],[8,7]]]},
+r:{w:7.6,s:[[[2,-10],[2,0]],[[2,-6],[3.8,-9],[6,-10],[7.4,-9]]]},
+s:{w:8.4,s:[[[7,-8.4],[4.6,-10],[2.2,-8.8],[2,-6.6],[4.4,-5.2],[6.6,-3.6],[6.6,-1.4],[4.2,-.1],[1.2,-1.6]]]},
+t:{w:7.4,s:[[[3.2,-15.5],[3.2,-3],[4,-.6],[6.4,-.2]],[[.4,-10],[6.6,-10]]]},
+u:{w:10.6,s:[[[2,-10],[2,-3.4],[3.4,-.6],[5.4,-.2],[7.6,-2.6],[8.2,-6]],[[8.2,-10],[8.2,-3],[8.9,-.6],[10.4,-.2]]]},
+v:{w:9.2,s:[[[1,-10],[4.5,-.2]],[[4.5,-.2],[8,-10]]]},
+w:{w:13.2,s:[[[1,-10],[3.8,-.2]],[[3.8,-.2],[6.5,-9]],[[6.5,-9],[9.2,-.2]],[[9.2,-.2],[12,-10]]]},
+x:{w:8.8,s:[[[1,-10],[7.6,0]],[[7.6,-10],[1,0]]]},
+y:{w:9.2,s:[[[1,-10],[4.6,-.6]],[[8.2,-10],[4.6,-.6],[3,4.6],[.8,6.4]]]},
+z:{w:8.8,s:[[[1.2,-10],[7.4,-10]],[[7.4,-10],[1.2,0]],[[1.2,0],[7.6,0]]]},
+',':{w:4.6,s:[[[2.4,-1],[2.6,.4],[1.4,3]]]},
+'.':{w:4.6,s:[[[2.2,-1],[2.5,-.3]]]},
+"'":{w:3.6,s:[[[2,-17.5],[1.6,-13.5]]]},
+'!':{w:5,s:[[[2.4,-18],[2.3,-5]],[[2.2,-1],[2.5,-.3]]]},
+'?':{w:9,s:[[[1.6,-14.4],[3,-17.2],[5.6,-18],[7.7,-16.2],[7.2,-13.4],[4.8,-11],[4.1,-8],[4.1,-5]],[[4,-1],[4.3,-.3]]]},
+'-':{w:7,s:[[[1.4,-5],[5.6,-5]]]},
+};
+
+// ===== BUILD THE PAGE =====
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+$('#mail').textContent=EMAIL;$('#mail').href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Hi Nitya Shrivastava 👋');
+let shownPhone=false;$('#hi').onclick=()=>{if(shownPhone)location.href='tel:+91'+PHONE;shownPhone=true;$('#hi').textContent='+91 '+PHONE};
+$('#tags').innerHTML=SKILLS.map((s,i)=>`<span class="tag" style="--c:${C[i%6]}${i%6==3?';color:#fbf0e2':''}">${s}</span>`).join('');
+$('#steps').innerHTML=STEPS.map((s,i)=>`<div><div class="num">${i+1}</div><h3>${s[0]}</h3><p class="wait">${s[1]}</p></div>`).join('');
+// animated placeholder pictures: agents, label scan, summarizer, document chat
+const box4=(x,y,w,h,f='#fffaf2',a='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${f}" ${a}/>`;
+const wait4=t=>`style="animation-delay:${t}s"`;
+const ART=[
+()=>'<path class="d" d="M480 110L250 300L480 490L710 300ZM250 300H710"/>'+[[480,110],[250,300],[710,300],[480,490]].map(([x,y],i)=>`<circle class="p" ${wait4(i*.5)} cx="${x}" cy="${y}" r="62" fill="#fffaf2"/><circle cx="${x}" cy="${y}" r="20"/>`).join(''),
+()=>box4(300,90,360,450)+[150,205,260,315,370,425,480].map((y,i)=>box4(340,y,i%2?200:280,24,'#26262b')).join('')+box4(260,110,440,12,'#ff5a36','class="s"'),
+()=>[120,170,220,270,320,370,420,470].map((y,i)=>box4(90,y,i%3?340:270,22,'#26262b')).join('')+'<path class="d" d="M470 300H540"/>'+[220,290,360].map((y,i)=>box4(580,y,i<2?300:200,34,'#fffaf2',`class="g" ${wait4(i*.5)}`)).join(''),
+()=>box4(90,130,270,380,'#e6dfd0')+box4(120,100,270,380)+[150,200,250,300,350,400].map(y=>box4(150,y,210,18,'#26262b')).join('')+box4(520,130,340,80,'#fffaf2','class="p"')+box4(460,270,380,130,'#26262b')+[0,1,2].map(i=>`<circle class="p" ${wait4(i*.25)} cx="${590+i*60}" cy="335" r="16" fill="#fffaf2"/>`).join('')];
+const demo=(i,k)=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="#26262b"><style>.p,.g{transform-box:fill-box;transform-origin:center;animation:p 2s ease-in-out infinite}.g{transform-origin:left;animation:g 3s infinite both}.s{animation:s 2.6s ease-in-out infinite alternate}.d{fill:none;stroke:#26262b;stroke-width:9;stroke-dasharray:18 16;animation:d 1s linear infinite}@keyframes p{50%{transform:scale(1.14)}}@keyframes g{0%{transform:scaleX(0)}45%,100%{transform:none}}@keyframes s{to{transform:translateY(410px)}}@keyframes d{to{stroke-dashoffset:-34}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="960" height="600" fill="${C[i]}"/><rect width="960" height="44" opacity=".15"/><circle cx="28" cy="22" r="7"/><circle cx="52" cy="22" r="7"/><circle cx="76" cy="22" r="7"/>${ART[k%4]()}</svg>`);
+$('#grid').innerHTML=WORK.map(([id,n,l,line,img],i)=>`<div class="wait"><a class="card" href="${l}" target="_blank" rel="noopener"><img src="${img||demo([0,1,2,5][i%4],i)}" alt="Screenshot of ${n}"><div class="strip" style="--c:${C[i%6]}${i%6==3?';color:#fbf0e2':''}"><span>${n}</span><i></i></div><p>${line}</p></a></div>`).join('');
+
+let seed;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+$('#rack').innerHTML=RACK.map(([t,l,h,c,li,dk,sh,tc],i)=>{seed=i+7;const top=sh?150:14,fs=t.length>8?30:46,start=h-24,end=t.length>15?156:start-t.length*fs*(t.length>8?.66:.75);let bars='',y=top+14;
+for(let n=0;n<22;n++){const b=2+rnd()*4,g=2+rnd()*3;if(y+b>end-12)break;bars+=`<rect x="34" y="${y}" width="32" height="${b}"/>`;y+=b+g}
+return `<a href="${l}" aria-label="${t.replace('®','')}" style="animation-delay:${i*90}ms"${l[0]=='#'?'':' target="_blank" rel="noopener"'}><svg viewBox="0 0 100 ${h}"><path fill="${c}" d="M4 ${top}H96V${h}H4z"/><path fill="${li}" d="M4 ${top}H28V${h}H4z"/><path fill="${dk}" d="M74 ${top}H96V${h}H74z"/>${sh?'<path fill="#e2b98a" d="M4 150L38 40H62L96 150L74 138L51 154L28 138Z"/><path fill="#c99a68" d="M62 40L96 150L74 138Z"/><path fill="#3a3a3d" d="M38 40L50 2L62 40Z"/>':`<path fill="${li}" d="M4 4H96V14H4z"/>`}<g fill="${tc}" font-family="Archivo,Arial Black,sans-serif"><g>${bars}</g><text transform="translate(${50+fs*.3} ${start}) rotate(-90)" font-size="${t.length>15?17:fs}" ${t.length>15?`textLength="${h-180}" lengthAdjust="spacingAndGlyphs"`:''} font-weight="900">${t}</text><text transform="translate(91 ${start}) rotate(-90)" font-size="11" font-weight="600">HIGH QUALITY WEBSITES</text></g></svg></a>`}).join('');
+
+$('#pen').innerHTML='<path fill="#f29bb0" d="M8 30Q8 0 30 0T52 30V46H8z"/><path fill="#d97b92" d="M40 4Q52 10 52 30V46H40z"/><path fill="#c9c6c0" d="M8 46H52V80H8z"/><path stroke="#777" stroke-width="3" d="M8 55H52M8 70H52"/><path fill="#ff5a36" d="M8 80H52V330H8z"/><path fill="#ff8265" d="M8 80H20V330H8z"/><path fill="#d43f20" d="M40 80H52V330H40z"/><text transform="translate(34 100) rotate(90)" font-family="Archivo,Arial Black,sans-serif" font-weight="900" font-size="13" fill="#26262b">PORTFOLIO PENCIL®</text><path fill="#e2b98a" d="M8 330L19 322L30 332L41 322L52 330L36 396H24z"/><path fill="#c99a68" d="M41 322L52 330L36 396z"/><path fill="#3a3a3d" d="M24 396H36L30 420z"/>';
+
+// ===== EXPERIENCE ANIMATION =====
+const node=(x,y,c='#fffaf2',k='')=>`<circle class="${k}" cx="${x}" cy="${y}" r="30" fill="${c}" stroke="#26262b" stroke-width="6"/>`;
+const label=(x,y,t)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="28">${t}</text>`;
+$('#xpimg').src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" fill="#26262b"><style>.m{transform-box:fill-box;transform-origin:left;animation:m 5s ease-in-out infinite both}.a{animation:a 5s ease-in-out infinite}.b{animation:b 5s ease-in-out infinite}.f{fill:none;stroke:#26262b;stroke-width:6;stroke-dasharray:14 14;animation:f 1s linear infinite}.p{transform-box:fill-box;transform-origin:center;animation:p 2.5s ease-in-out infinite}@keyframes m{0%,15%{transform:scaleX(0)}40%,90%{transform:none}100%{transform:scaleX(0)}}@keyframes a{0%,20%,100%{transform:none}55%,85%{transform:translate(55px,40px)}}@keyframes b{0%,20%,100%{transform:none}55%,85%{transform:translate(-55px,-40px)}}@keyframes f{to{stroke-dashoffset:-28}}@keyframes p{50%{transform:scale(1.18)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="960" height="660" fill="#e6dfd0"/><rect x="60" y="70" width="330" height="430" rx="16" fill="#fffaf2"/>${[120,180,240,300,360,420].map((y,i)=>`<rect x="95" y="${y}" width="${i%2?180:260}" height="22" rx="11" opacity=".3"/>`+(i%2?`<rect class="m" style="animation-delay:${i*.2}s" x="95" y="${y-8}" width="200" height="38" rx="6"/>`:'')).join('')}<path class="f" d="M400 285H500"/><path fill="none" stroke="#26262b" stroke-width="6" d="M720 150L580 280L720 420L850 280Z M580 280H850"/>${node(720,150,'#4cae5c','p')}${node(580,280,'#5b86c9')}${node(850,280,'#f0a02c')}${node(720,420,'#ff5a36')}<g class="a">${node(525,240,'#5b86c9')}</g><g class="b">${node(905,320,'#f0a02c')}</g>${label(225,570,'mask personal data')}${label(715,570,'merge duplicate nodes')}</svg>`);
+
+// ===== PENCIL ALPHABET =====
+const NS='http://www.w3.org/2000/svg';
+const curve=p=>{let d='M'+p[0];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],e=p[i+2]||c;d+=p.length<3?'L'+c:`C${[b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6]} ${[c[0]-(e[0]-b[0])/6,c[1]-(e[1]-b[1])/6]} ${c}`}return d};
+function path(parent,d,w,op){const p=document.createElementNS(NS,'path');p.setAttribute('d',d);if(w)p.style.strokeWidth=w;if(op)p.style.opacity=op;parent.append(p);const L=p.getTotalLength();p.style.strokeDasharray=`${L+1} ${L+1}`;p.style.strokeDashoffset=L+1;p.L=L;return p}
+function write(h){h.dataset.t??=h.textContent;const text=h.dataset.t;if(!h.hasAttribute('aria-label'))h.setAttribute('aria-label',text);
+h.innerHTML='';const W=h.clientWidth,u=parseFloat(getComputedStyle(h).fontSize)/20,centre=!!h.closest('#contact');
+const width=s=>[...s].reduce((a,c)=>a+(c==' '?5.6:G[c]?G[c].w:0),0)*u*1.02+3*u;
+const lines=[''];for(const w of text.toLowerCase().split(' ')){const l=lines.at(-1),n=l?l+' '+w:w;l&&width(n)>W?lines.push(w):lines[lines.length-1]=n}
+const k=Math.min(1,W/Math.max(...lines.map(width))),v=u*k,H=lines.length*25*v;
+const svg=document.createElementNS(NS,'svg'),g=document.createElementNS(NS,'g');svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('aria-hidden','true');g.setAttribute('style',`fill:none;stroke:#26262b;stroke-linecap:round;stroke-linejoin:round;filter:url(#rough)`);svg.append(g);h.append(svg);
+const mark=(line,x0,base)=>{const i=line.indexOf('build');if(!h.matches('.head')||i<0)return;const m=document.createElementNS(NS,'rect'),at=t=>(width(t)-3*u)*k;
+for(const [a,val] of [['x',x0+at(line.slice(0,i))],['y',base-5*v],['width',at('build')+2*v],['height',7*v],['fill','#f0a02c'],['fill-opacity',.45],['class','late']])m.setAttribute(a,val);svg.prepend(m)};
+seed=41;const segs=[];let last;
+lines.forEach((line,n)=>{const lw=width(line)*k;let x=centre?(W-lw)/2:0;const x0=x,base=(19+n*25)*v;
+mark(line,x0,base);for(const c of line){if(c==' '){x+=5.6*v;continue}const L=G[c];if(!L)continue;const lean=.12+(rnd()-.5)*.05,up=(rnd()-.5)*.7;
+for(const s of L.s){const d=curve(s.map(([a,b])=>[+(x+(a-b*lean+(rnd()-.5)*.36)*v).toFixed(2),+(base+(b+up+(rnd()-.5)*.36)*v).toFixed(2)]));const sw=Math.max(2,.95*v),ghost=path(g,d,sw,.11);segs.push({p:path(g,d,sw),ghost,svg})}x+=L.w*v}
+last={x:x0,w:x-x0,y:base}});
+return {segs,u:v,len:lines.reduce((a,l)=>a+width(l)*k,0),svg,last}}
+
+// a finished list of strokes, measured in page coordinates
+function item(segs,u,dep,thr,dur){let total=0,prev;for(const s of segs){const r=s.svg.getBoundingClientRect();s.ox=r.left;s.oy=r.top+scrollY;s.a=pt(s,0);s.z=pt(s,s.p.L);s.hop=prev?Math.hypot(s.a.x-prev.x,s.a.y-prev.y):0;total+=s.hop/2;s.at=total;total+=s.p.L;prev=s.z}return{segs,u,dep,thr,dur,total,p:0,max:0}}
+function pt(s,l){const q=s.p.getPointAtLength(l);return{x:q.x+s.ox,y:q.y+s.oy}}
+function show(it,p){it.p=p;it.max=Math.max(it.max,p);const d=p*it.total;let tip={...it.segs[0].a,lift:p>=1?1:0},prev=it.segs[0].a;
+for(const s of it.segs){const n=clamp(d-s.at,0,s.p.L);s.p.style.strokeDashoffset=s.p.L+1-n-(n>=s.p.L?1:0);s.p.style.visibility=n?'':'hidden';
+if(s.ghost){const m=clamp(it.max*it.total-s.at,0,s.p.L);s.ghost.style.strokeDashoffset=s.p.L+1-m;s.ghost.style.visibility=m?'':'hidden'}
+if(d>=s.at)tip={...pt(s,n),lift:0};else if(s.hop&&d>s.at-s.hop/2){const f=(d-s.at+s.hop/2)/(s.hop/2);tip={x:prev.x+(s.a.x-prev.x)*f,y:prev.y+(s.a.y-prev.y)*f,lift:s.hop>4*it.u?1:.2}}prev=s.z}
+if(p>=1)tip={...prev,lift:1};it.tip=tip;it.dep?.classList.toggle('on',p>it.thr)}
+
+// ===== LAYOUT =====
+let lastH=0;const layer=$('#layer'),dood=$('#doodles'),pen=$('#pen');let items=[],hello;
+function doodle(pts,dep,thr){const p=path(dood,curve(pts));return item([{p,svg:dood}],4,dep,thr,p.L*.08)}
+const box=e=>{const r=e.getBoundingClientRect();return{x:r.left,y:r.top+scrollY,w:r.width,h:r.height}};
+const ring=(e,rx,ry)=>{const b=box(e);return Array.from({length:18},(_,i)=>{const a=-2.4+i/17*6.9,w=1+Math.sin(i*2.3)*.04+i*.004;return[b.x+b.w/2+Math.cos(a)*rx*w,b.y+b.h/2+Math.sin(a)*ry*w]})};
+function layout(){const old=items;layer.style.height='0';dood.innerHTML='';
+const h1=write($('h1')),hd=write($('.head'));const hp=hello?.p??0;hello=item(h1.segs.concat(hd.segs),hd.u);show(hello,hp);
+const made=$$('h2,h3').map(h=>[h,write(h)]);layer.style.height=document.body.scrollHeight+'px';items=[];
+const head=(h,m,dep)=>items.push(item(m.segs,m.u,dep,.35,Math.max(40,m.len*.22)));
+const squiggle=(h,m)=>{const b=box(m.svg),{x,w,y}=m.last,n=Math.max(6,w/26|0);items.push(doodle(Array.from({length:n+1},(_,i)=>[b.x+x+w*i/n,b.y+y+9*m.u+(i%2?4:-3)])))};
+made.forEach(([h,m])=>{if(h.tagName=='H3'){const s=h.parentNode;items.push(doodle(ring(s.firstChild,30,34)));head(h,m,s.lastChild)}
+else{const sec=h.closest('section').id;if(sec=='contact'){head(h,m);const b=box($('#reach')),a=Math.min(b.w*.56+20,innerWidth/2-6),c=b.h*.59+14,sq=v=>Math.sign(v)*Math.sqrt(Math.abs(v));
+items.push(doodle(Array.from({length:30},(_,i)=>{const t=-2.4+i/29*6.9,w=1+i*.001;return[b.x+b.w/2+sq(Math.cos(t))*a*w,b.y+b.h/2+sq(Math.sin(t))*c*w]})))}else{head(h,m,sec=='about'?$('#abt'):sec=='experience'?$('#xpw'):null);squiggle(h,m);
+if(sec=='work')$$('#grid>div').forEach(c=>{const b=box(c),x=b.x+b.w-18,y=b.y+6;const p=path(dood,`M${x-13} ${y}L${x-4} ${y+10}L${x+15} ${y-16}`);items.push(item([{p,svg:dood}],4,c,.5,40))})}}});
+// give each thing its own slice of scroll
+let end=0;for(const it of items){const s=it.segs[0];it.b=Math.max(s.a.y-60-innerHeight*.62,end);end=it.e=it.b+it.dur}
+const max=document.documentElement.scrollHeight-innerHeight-2,K=max-innerHeight*.8;
+if(end>max){const f=v=>v>K?K+(v-K)*(max-K)/(end-K):v;for(const it of items){it.b=f(it.b);it.e=f(it.e)}}
+items.forEach((it,i)=>{it.max=old[i]?.max??0;show(it,still?1:clamp((cur-it.b)/(it.e-it.b)))});lastH=$('main').offsetHeight}
+
+// ===== ANIMATE =====
+let cur=scrollY,x=-80,y=innerHeight*.4,lean=0,flip=0,erasing=false,lastCrumb=0,t0=null,introDone=false;
+const reveal=()=>{introDone=true;$$('.late').forEach((e,i)=>e.style.transitionDelay=i*130+'ms');document.body.classList.add('shown')};
+function frame(now){const gap=scrollY-cur;cur+=gap*.22;if(Math.abs(gap)<.3)cur=scrollY;
+if(gap<-1)erasing=true;else if(gap>1)erasing=false;
+let active,done;for(const it of items){const p=clamp((cur-it.b)/(it.e-it.b));if(p!==it.p)show(it,p);if(p>0&&p<1)active=it;if(p>=1)done=it}
+let t;if(!introDone){const p=scrollY>30?1:clamp((now-t0-500)/5600);show(hello,p);t=now-t0<500?{x:-80,y:hello.tip.y,lift:1}:hello.tip;if(p>=1)reveal()}else {t=(active||done||hello).tip;if(!active&&!done){const r=$('.btns').getBoundingClientRect();t={x:innerWidth<900?innerWidth-70:$('.words').getBoundingClientRect().right-90,y:r.bottom+scrollY,lift:1}}if(!active)t={x:clamp(t.x,30,innerWidth-70),y:clamp(t.y,scrollY+innerHeight*.3,scrollY+innerHeight*.82),lift:1}}
+const px=x;x+=(t.x-x)*.3;y+=(t.y-y)*.3;lean+=(clamp((x-px)*.6,-9,9)-lean)*.2;flip+=((erasing?180:0)-flip)*.2;
+const s=innerWidth<560?.5:innerWidth<900?.62:.78,H=420*s,l=t.lift;
+Object.assign(pen.style,{width:60*s+'px',height:H+'px',left:x-30*s+'px',top:y-H-12*l+'px',transform:`rotate(${30+lean}deg) translateY(${-H/2}px) rotate(${flip}deg) translateY(${H/2}px)`,filter:`drop-shadow(${4+10*l}px ${4+10*l}px ${2+6*l}px rgba(0,0,0,${.25-.1*l}))`});
+const pill=$('#pill');pill.textContent=erasing?'erasing':scrollY>5?'writing':'scroll to write';pill.classList.toggle('er',erasing);
+if(erasing&&active&&Math.abs(gap)>1&&now-lastCrumb>45){lastCrumb=now;const c=document.createElement('i');c.className='crumb';c.style.left=x+'px';c.style.top=y+'px';layer.append(c);c.animate([{transform:'none',opacity:1},{transform:`translate(${Math.random()*40-20}px,70px) rotate(${Math.random()*360}deg)`,opacity:0}],900).onfinish=()=>c.remove()}
+requestAnimationFrame(frame)}
+
+addEventListener('scroll',()=>$('nav').classList.toggle('s',scrollY>30),{passive:true});
+const fonts=Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,2000))]);
+fonts.then(()=>{layout();
+if(still){show(hello,1);reveal();return}
+if(scrollY>30){show(hello,1);reveal()}
+requestAnimationFrame(n=>{t0=n;frame(n)});
+let timer,w=innerWidth;const again=()=>{clearTimeout(timer);timer=setTimeout(layout,200)};
+addEventListener('resize',()=>{if(innerWidth!=w){w=innerWidth;again()}});
+addEventListener('load',again);new ResizeObserver(()=>{if($('main').offsetHeight!=lastH)again()}).observe($('main'))});
+</script></body></html>
